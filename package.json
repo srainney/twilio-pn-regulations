@@ -1,0 +1,27 @@
+{
+  "name": "twilio-pn-regulations-scraper",
+  "version": "1.0.0",
+  "description": "Scrapes Twilio Phone Number Regulatory Guidelines and syncs with Airtable",
+  "main": "scraper.js",
+  "scripts": {
+    "start": "node scraper.js",
+    "test": "node scraper.js"
+  },
+  "keywords": [
+    "twilio",
+    "scraper",
+    "airtable",
+    "regulations"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "airtable": "^0.12.2",
+    "cheerio": "1.0.0-rc.12",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^17.3.1"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}
